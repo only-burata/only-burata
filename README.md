@@ -1,16 +1,55 @@
-## Hi there 👋
+# 👋 Hi, I'm Burata Bariziga Orage
 
-<!--
-**only-burata/only-burata** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring smart contract developer with a passion for building secure and impactful decentralized applications. I love working with blockchain technology and am currently focused on crowdfunding solutions.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Current Project
+
+**Crowdfunding dApp**  
+A decentralized application enabling transparent and efficient fundraising on the blockchain.
+
+- [Crowdfunding-Project Repository](https://github.com/only-burata/crowdfunding-project)
+
+---
+
+## 🛠️ Skills
+
+- **Solidity**
+- **JavaScript**
+- Smart Contract Architecture
+- dApp Development
+
+---
+
+## 📚 Learning Journey
+
+I'm actively learning and growing as a developer through structured programs and hands-on practice:
+
+- **Alchemy University** – Deepening blockchain, smart contract, and web3 development skills  
+- **Cyfrin Updraft** – Advancing Solidity expertise and best practices for secure smart contract development  
+
+---
+
+## ✨ Hobbies
+
+- Reading
+- Doing hands-on projects and crafts
+
+---
+
+## 🌐 Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/burata-bariziga-orage-4562aa338)
+- [X (Twitter)](https://twitter.com/just_burata)
+
+---
+
+## 📂 Featured Repositories
+
+- [Crowdfunding Project](https://github.com/only-burata/crowdfunding-project)
+- [First-repo Foundry Fund Me](https://github.com/only-burata/First-repo_Foundry-fund-me)
+
+---
+
+> “Let’s build something great together. Always learning, always growing.”
